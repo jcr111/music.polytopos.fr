@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polytopos Musique</title>
+<meta name="description" content="Site en construction. GG Tuner, l'accordeur de Polytopos, arrive bientôt.">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121212;--text:#ececec;--muted:#a8a8a8;--accent:#f6a045;--line:#2c2c2c}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:32px 16px;text-align:center}
+svg{width:min(200px,50vw);height:auto;margin-bottom:28px}
+.fork{fill:none;stroke:var(--accent);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.wave{fill:none;stroke:var(--accent);stroke-width:5;stroke-linecap:round;opacity:0;animation:pulse 2.4s ease-out infinite}
+.w2{animation-delay:.4s}.w3{animation-delay:.8s}
+@keyframes pulse{0%{opacity:0}25%{opacity:.85}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.wave{animation:none;opacity:.6}}
+h1{font-size:clamp(1.5rem,5vw,2rem);font-weight:600;letter-spacing:.01em}
+p{color:var(--muted);margin-top:12px;line-height:1.5;max-width:30em;width:100%}
+.en{width:100%;max-width:30em}
+.en{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.en h2{font-size:1.05rem;font-weight:600;color:var(--text)}
+footer{margin-top:40px;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 200 240" role="img" aria-label="Diapason">
+  <path class="fork" d="M70 30 V110 a30 30 0 0 0 60 0 V30"/>
+  <path class="fork" d="M100 140 V215"/>
+  <path class="wave" d="M45 50 a40 40 0 0 0 0 50"/>
+  <path class="wave w2" d="M30 38 a60 60 0 0 0 0 74"/>
+  <path class="wave w3" d="M15 26 a80 80 0 0 0 0 98"/>
+  <path class="wave" d="M155 50 a40 40 0 0 1 0 50"/>
+  <path class="wave w2" d="M170 38 a60 60 0 0 1 0 74"/>
+  <path class="wave w3" d="M185 26 a80 80 0 0 1 0 98"/>
+</svg>
+<h1>Site en construction</h1>
+<p>GG Tuner, l'accordeur précis à l'oreille, arrive bientôt.</p>
+<div class="en" lang="en">
+  <h2>Under construction</h2>
+  <p>GG Tuner, the tuner that is accurate by ear, is coming soon.</p>
+</div>
+<footer>Polytopos</footer>
+</body>
+</html>
