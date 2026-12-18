@@ -3,46 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Polytopos Musique</title>
-<meta name="description" content="Site en construction. GG Tuner, l'accordeur de Polytopos, arrive bientôt.">
-<meta name="robots" content="noindex">
+<title>Polytopos Musique, applications pour musiciens</title>
+<meta name="description" content="Les applications pour musiciens de Polytopos : GG Tuner, accordeur de grande précision pour iPhone et iPad.">
+<link rel="stylesheet" href="gg-tuner/style.css">
 <style>
-:root{--bg:#121212;--text:#ececec;--muted:#a8a8a8;--accent:#f6a045;--line:#2c2c2c}
-*{box-sizing:border-box;margin:0}
-html,body{height:100%}
-body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:32px 16px;text-align:center}
-svg{width:min(200px,50vw);height:auto;margin-bottom:28px}
-.fork{fill:none;stroke:var(--accent);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
-.wave{fill:none;stroke:var(--accent);stroke-width:5;stroke-linecap:round;opacity:0;animation:pulse 2.4s ease-out infinite}
-.w2{animation-delay:.4s}.w3{animation-delay:.8s}
-@keyframes pulse{0%{opacity:0}25%{opacity:.85}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.wave{animation:none;opacity:.6}}
-h1{font-size:clamp(1.5rem,5vw,2rem);font-weight:600;letter-spacing:.01em}
-p{color:var(--muted);margin-top:12px;line-height:1.5;max-width:30em;width:100%}
-.en{width:100%;max-width:30em}
-.en{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
-.en h2{font-size:1.05rem;font-weight:600;color:var(--text)}
-footer{margin-top:40px;font-size:.85rem;color:var(--muted)}
+.brand svg{width:44px;height:53px;flex:none}
+.fork{fill:none;stroke:var(--accent);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.app{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.app img{width:72px;height:72px;border-radius:16px;flex:none}
+.app h3{font-size:17px;margin:0 0 4px}
+.app p{margin:0 0 8px}
+.app p:last-child{margin:0}
+@media (max-width:420px){.app{flex-direction:column}}
 </style>
 </head>
 <body>
-<svg viewBox="0 0 200 240" role="img" aria-label="Diapason">
-  <path class="fork" d="M70 30 V110 a30 30 0 0 0 60 0 V30"/>
-  <path class="fork" d="M100 140 V215"/>
-  <path class="wave" d="M45 50 a40 40 0 0 0 0 50"/>
-  <path class="wave w2" d="M30 38 a60 60 0 0 0 0 74"/>
-  <path class="wave w3" d="M15 26 a80 80 0 0 0 0 98"/>
-  <path class="wave" d="M155 50 a40 40 0 0 1 0 50"/>
-  <path class="wave w2" d="M170 38 a60 60 0 0 1 0 74"/>
-  <path class="wave w3" d="M185 26 a80 80 0 0 1 0 98"/>
-</svg>
-<h1>Site en construction</h1>
-<p>GG Tuner, l'accordeur précis à l'oreille, arrive bientôt.</p>
-<div class="en" lang="en">
-  <h2>Under construction</h2>
-  <p>GG Tuner, the tuner that is accurate by ear, is coming soon.</p>
+<header>
+<div class="brand"><svg viewBox="58 18 84 209" aria-hidden="true"><path class="fork" d="M70 30 V110 a30 30 0 0 0 60 0 V30"/><path class="fork" d="M100 140 V215"/></svg><div><p class="name">Polytopos Musique</p><p class="tag">Les applications pour musiciens de Polytopos</p></div></div>
+<nav aria-label="Rubriques">
+<ul>
+<li><a href="./" aria-current="page">Applications</a></li>
+<li><a href="https://polytopos.fr/">Polytopos</a></li>
+<li><a href="https://polytopos.fr/mentions-legales.html">Mentions légales</a></li>
+<li class="lang"><a href="#en" lang="en" hreflang="en">English</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<h1>Applications</h1>
+<p class="lead">Polytopos conçoit et édite des applications pour musiciens. Elles allient la rigueur de l'acoustique musicale et le soin d'un logiciel bien fait.</p>
+
+<div class="app">
+<img src="gg-tuner/icone.png" alt="Icône de GG Tuner" width="72" height="72">
+<div>
+<h3>GG Tuner</h3>
+<p>Un accordeur de grande précision pour la guitare, avec un mode chromatique pour tous les instruments. Pour iPhone et iPad.</p>
+<p class="meta">Bientôt sur l'App Store.</p>
+<p><a href="gg-tuner/">Assistance</a> · <a href="gg-tuner/confidentialite.html">Confidentialité</a> · <a href="gg-tuner/apropos.html">À propos</a></p>
 </div>
-<footer>Polytopos · <a href="mentions-legales.html" style="color:inherit">Mentions légales</a></footer>
+</div>
+
+<h2 id="en" lang="en">Apps for musicians</h2>
+<div lang="en">
+<p>Polytopos designs and publishes apps for musicians.</p>
+<div class="app">
+<img src="gg-tuner/icone.png" alt="GG Tuner icon" width="72" height="72">
+<div>
+<h3>GG Tuner</h3>
+<p>A high-precision tuner for the guitar, with a chromatic mode for every instrument. For iPhone and iPad.</p>
+<p class="meta">Coming soon to the App Store.</p>
+<p><a href="gg-tuner/en.html">Support</a> · <a href="gg-tuner/privacy.html">Privacy</a> · <a href="gg-tuner/about.html">About</a></p>
+</div>
+</div>
+<p>About the company: <a href="https://polytopos.fr/en.html">polytopos.fr</a>.</p>
+</div>
+</main>
+
+<footer>
+<p>© 2026 Polytopos · <a href="https://polytopos.fr/mentions-legales.html">Mentions légales</a> · <a href="mailto:music@polytopos.fr">music@polytopos.fr</a></p>
+</footer>
 </body>
 </html>
